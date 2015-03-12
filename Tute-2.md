@@ -21,18 +21,18 @@
 
 **Product driven vs non-project driven**
 
-**Project driven companies will use pure project or matrix structure and the Project Manager has more authority**
-**Profit for Product driven will have an expected profit with a project budget**
-**Project driven companies' employees responsibility can be ambiguous**
-**Project driven example: consulting (PwC)
+ * **Project driven companies will use pure project or matrix structure and the Project Manager has more authority**
+ * **Profit for Product driven will have an expected profit with a project budget**
+ * **Project driven companies' employees responsibility can be ambiguous**
+ * **Project driven example: consulting (PwC)**
 
-**Non-Product driven companies will use traditional or matrix and profit is earned from daily production**
-**Non-Product driven companies responsibility is clear**
-**Non-Product driven example: manufacturing**
+ * **Non-Product driven companies will use traditional or matrix and profit is earned from daily production**
+ * **Non-Product driven companies responsibility is clear**
+ * **Non-Product driven example: manufacturing**
 
-Project driven has less job security
-Project is temporary
-Operational is long term
+ * Project driven has less job security
+ * Project is temporary
+ * Operational is long term
 
 
 o Organisational structure
