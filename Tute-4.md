@@ -1,6 +1,8 @@
 ### Activity 1:
 
  * **What is involved in project scope management, and why is good project scope management so important for IT projects?**
+
+The main purpose is to avoid scope creep 
  
  * **What is involved in collecting requirements for a project? Why is it often so difficult?**
 
@@ -28,7 +30,10 @@ The different approaches are as followed:
    * Mind-mapping approach: Write tasks in a non-linear, branching format and then create the WBS structure.
 
  * **What is the main technique for validating scope?**
- **Scope Control**
+
+**USING THE TRACE-ABILITY MATRIX**
+
+ Scope Control
   * Scope control involves controlling changes to the project scope.
   * Goals of scope control are to:
      – Influence the factors that cause scope changes.
@@ -40,3 +45,19 @@ The different approaches are as followed:
  * **What processes are involved in project human resource management?**
 
  * **What is the role of the project manager in Agile IT teams?**
+
+Most important task is to ensure communication with the client and make sure that the log and sprint tasks are completed on time.
+
+### Activity 2:
+Just a case study. 
+
+**important**
+Functional describes what the system will do
+non-functional describes how the system will do it.
+
+Anything that is classed as requirement gathering is **not** a subclass of functional or non-functional requirements.
+
+
+### Activity 3:
+### Activity 4:
+### Activity 5:
